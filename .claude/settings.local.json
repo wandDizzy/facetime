@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(./venv/Scripts/python.exe -m pip install -r requirements.txt)",
+      "Bash(where python *)",
+      "Bash(where py *)",
+      "PowerShell(Get-Command python, python3, py -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command python -All -ErrorAction SilentlyContinue)",
+      "PowerShell(Get-Command py -All -ErrorAction SilentlyContinue)",
+      "Bash(python3.12 --version)",
+      "Bash(py -3.12 --version)",
+      "Bash(rm -rf venv)",
+      "Bash(python3.12 -m venv venv)",
+      "Bash(./venv/Scripts/python.exe --version)",
+      "Bash(./venv/Scripts/python.exe -m pip install --upgrade pip)",
+      "Bash(./venv/Scripts/python.exe -c \"import tensorflow as tf; import tf_keras; import cv2; import PIL; import numpy as np; print\\('tensorflow', tf.__version__\\); print\\('tf_keras', tf_keras.__version__\\); print\\('cv2', cv2.__version__\\); print\\('Pillow', PIL.__version__\\); print\\('numpy', np.__version__\\)\")",
+      "Bash(./venv/Scripts/python.exe -m pip show tensorflow)",
+      "Bash(./venv/Scripts/python.exe -m pip install --force-reinstall tensorflow==2.21.0)",
+      "Bash(./venv/Scripts/python.exe -c \"import tensorflow as tf; print\\('tensorflow', tf.__version__\\)\")"
+    ]
+  }
+}
